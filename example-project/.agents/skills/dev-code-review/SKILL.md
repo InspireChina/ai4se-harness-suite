@@ -65,6 +65,8 @@ git diff main...HEAD --stat   # 改动文件清单
 ### 命名与风格
 
 - [ ] 类名、方法名、字段名符合 `docs/standards/naming.md`
+- [ ] 注释符合 `docs/standards/naming.md` 的「注释」小节（默认靠结构与命名自表达，无禁写噪音注释，仅留必要 `why` 与工具/契约注释）
+- [ ] 修改旧代码时已顺手清理触达代码块内的过期/冗余注释，未为清注释扩大无关文件 diff
 - [ ] REST 路径符合 `docs/standards/api-design.md`（`/api/v1/resource`，admin 用 `/admin/xxx`）
 - [ ] 没有无用 import、没有 `TODO` 残留、没有调试 `console.log`
 - [ ] 复用了现有的 assembler / converter / repository 模式，没有自创一套
@@ -90,7 +92,7 @@ git diff main...HEAD --stat   # 改动文件清单
 |---|---|---|
 | **Blocker** | 安全漏洞、数据损坏、违反分层、需求没实现 | 必须改，不合并 |
 | **Major** | 边界没覆盖、错误处理不对、文档没同步 | 必须改 |
-| **Minor** | 命名不一致、重复代码、注释缺失 | 建议改 |
+| **Minor** | 命名不一致、重复代码、冗余/过期注释或反直觉约束缺 `why` 说明 | 建议改 |
 | **Nit** | 纯风格偏好 | 作者自行决定 |
 
 **不要用 Minor / Nit 掩盖 Major。** 评审意见要指向 **规则**，不是"我觉得"。

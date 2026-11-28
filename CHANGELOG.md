@@ -16,6 +16,15 @@
 装进目标项目后，每个模块在 `.agents/harness/<模块>.json` 留一条清单，
 记着自己的版本与安装时的套件版本 —— 这是「装的是哪一版、落后多少」的机器可读答案。
 
+## [0.4.1] - 2026-11-28
+
+补入两项 AI 辅助研发实践：代码注释反过来管（默认自表达、只写 `why`）与复盘规则优先向 Lint/静态门禁下沉。
+
+- **注释规范（`naming.md` 单一事实源）**：`harness-installer/templates/docs/standards/naming.md` 与 `example-project/docs/standards/naming.md` 同步新增「注释」小节（默认不写手写说明注释、禁 4 类高频噪音注释、仅保留极短 `why` 与工具/契约必需注释、改旧代码顺手清理触达块过期注释）；同步两处 `docs/standards/README.md` 索引行
+- **评审与编写联动**：修正 `dev-code-review` 将「注释缺失」判为 Minor 的冲突项并补齐注释检查项；`dev-build` ① 增加 1 行注释指针减少返工；修正 `ba-write-spec` 将业务规则编号指向代码注释的旧表述，收口至 QA 覆盖矩阵
+- **复盘五层防错下沉**：升级 `pm-retro` 为五层优先级（架构消除 → 类型锁死 → 自定义 Lint/静态门禁［报错指明替代、存量用 ratchet 只卡新增］ → 行为测试 → 写进文档/提示词排最后），要求新增门禁先用历史真错回放报红，并在机械锁死后反向删除对应旧文字条款
+- **样例与清单同步**：以相对路径重装受影响的 `example-project` skills，同步 4 份 `.agents/harness/*.json` 清单的 `suite` 至 `0.4.1`（`overnight-runner` 自身版本保持 `0.1.0`）
+
 ## [0.4.0] - 2026-11-20
 
 把项目准备的架构职责拆成两半：BA 立业务意图，TL 接技术架构。

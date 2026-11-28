@@ -33,7 +33,7 @@ description: 安装 Agile Team SDD 技能套件（27 个 skill，覆盖 BA/TL/�
 | `dev-plan-amend` | 按人的修订意见改 plan | 构建决策不满意之后 |
 | `dev-build` | 全栈 LOOP：实现 → 自测/UI（**落盘记录修到绿**）→ 代码评审 | Plan 已确认，进入实现 |
 | `dev-self-test` | **真实本地环境** + 按 DST 执行并写 `*-self-test.md` | 实现后 / build LOOP 中 |
-| `dev-code-review` | 按项目规范做代码评审（build LOOP 调用，也可单跑） | build LOOP 中 / 审他人 MR |
+| `dev-code-review` | 按项目规范做代码评审，含 why 注释与去冗余检查（build LOOP 调用，也可单跑） | build LOOP 中 / 审他人 MR |
 | `dev-ui-review` | 原型对照字段/控件与截图，写 `*-ui-review.md` | 有 UI 改动时 / build LOOP 中 |
 | `dev-release-plan` | 整理当前迭代上线准备清单 | 迭代收尾，准备发版 |
 | `dev-create-mr` | 创建 Merge Request / Pull Request | 自测通过，准备提交评审 |
@@ -60,7 +60,7 @@ description: 安装 Agile Team SDD 技能套件（27 个 skill，覆盖 BA/TL/�
 |---|---|---|
 | `pm-estimate` | 基于需求分类基线表估算工作量 | 需求进迭代前 |
 | `pm-start-iteration` | 按版本名建立迭代目录 | 主会话拿到版本名之后 |
-| `pm-retro` | 复盘并把改进项回写到 harness 本身 | 迭代结束，或流程反复出问题 |
+| `pm-retro` | 复盘并回写 harness（优先向架构/类型/Lint 下沉，锁死后精简文档） | 迭代结束，或流程反复出问题 |
 
 ### Runner（无角色前缀）
 

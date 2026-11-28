@@ -10,7 +10,7 @@
 |---|---|---|
 | `architecture.md` | 预置 | 整体架构、模块边界、依赖方向 |
 | `layers.md` | 预置 | 分层职责：每层允许做什么、禁止做什么 |
-| `naming.md` | 预置 | 命名约定：包、类、方法、字段、REST 路径 |
+| `naming.md` | 预置 | 命名与注释约定：包、类、方法、字段、REST 路径、why 注释原则 |
 | `test.md` | 预置 | 测试规范：用例归属、覆盖要求、数据准备、闸门 |
 | `adr.md` | 预置 | 架构决策记录（ADR）写法；正文落在 `docs/architecture/tech/adr.md` |
 | `templates/` | 预置 | 代码模版 / snippet / ADR 模板，供复制 |

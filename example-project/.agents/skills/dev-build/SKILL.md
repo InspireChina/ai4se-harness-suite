@@ -97,6 +97,10 @@ description: 全栈实现 LOOP：按 Plan 写前后端、维护 progress，并�
 - Vue 3 Composition API + `<script setup>`
 - 按项目约定放置 views / stores；JWT 与 401 处理齐全
 
+### 注释
+
+- 遵循 `docs/standards/naming.md`：默认不写说明注释，仅保留结构表达不了的极短 `why` 与工具/契约必需注释；修改旧代码时顺手清理触达块内过期注释。
+
 实现细项勾完后进入 ②。
 
 ## ② 自测 — 调用 `dev-self-test`

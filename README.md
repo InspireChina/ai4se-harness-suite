@@ -121,7 +121,7 @@ AI4SE 框架构想（框内元素仅为示例，可能会装入更多实践）:
 | | `dev-plan-amend` | 按人的修订意见改 plan |
 | | `dev-build` | 全栈 LOOP：实现 + 自测/UI 落盘修到绿 + 代码评审 |
 | | `dev-self-test` | 真实本地环境按 DST 自测并落盘 |
-| | `dev-code-review` | 代码评审（由 build LOOP 调用，可单跑） |
+| | `dev-code-review` | 代码评审，含 why 注释与去冗余检查（由 build LOOP 调用，可单跑） |
 | | `dev-ui-review` | 原型对照字段/控件与截图并落盘 |
 | | `dev-release-plan` | 整理迭代上线准备清单 |
 | | `dev-create-mr` | 创建 Merge Request / Pull Request |
@@ -130,7 +130,7 @@ AI4SE 框架构想（框内元素仅为示例，可能会装入更多实践）:
 | | `qa-write-manual-plan` | 编写手动测试与冒烟用例计划 |
 | **PM** | `pm-estimate` | 基于需求分类基线表估算工作量 |
 | | `pm-start-iteration` | 按版本名建立迭代目录 |
-| | `pm-retro` | 复盘并把改进项回写到 harness 本身 |
+| | `pm-retro` | 复盘并回写 harness（优先向架构/类型/Lint 下沉，锁死后精简文档） |
 | **Runner** | `overnight-runner` | 队列跑已确认 plan（无角色前缀） |
 
 流程串起来：
@@ -171,6 +171,8 @@ ba-grill-me → ba-write-spec → pm-estimate
 | 全栈端到端 Loop 开发 | Plan（含 DST）确认后 `dev-build`：实现 → 真实环境自测落盘 → 原型 UI 对照落盘 → 代码评审，以记录修到绿 | [`dev-build`](agile-team-sdd/skills/dev-build-template/SKILL.md) · [流程指南](team-workflow-guide/index.html) |
 | 团队上下文共享 | BA / DEV / QA 等角色的产出物（规格、Plan、用例、事实文档、架构）都进代码仓库，换人 clone 即可接上 | [`example-project/docs/`](example-project/docs/README.md) · [Agent as Code](harness-installer/) |
 | 仓库布局 | 三种形态：单仓（前后端 + 文档 + harness 全放一起）· 嵌套（主仓装 harness，`containers/` 用 submodule 挂业务仓，**推荐**）· 并列（harness 独立仓与业务仓平级）；判据、命令与反模式见指南 §7 | [指南 §7](team-workflow-guide/index.html#repos) · [`example-project/`](example-project/)（单仓形态） |
+| 注释只写 why | 默认不写说明注释，靠结构与命名自表达；禁 4 类 AI 冗余注释，仅留必要 `why` 与工具/契约注释 | [naming.md](harness-installer/templates/docs/standards/naming.md) · [`dev-code-review`](agile-team-sdd/skills/dev-code-review-template/SKILL.md) |
+| 复盘向门禁下沉 | 重复问题按「架构 → 类型 → 自定义 Lint/棘轮 → 测试 → 文档排最后」下沉，真错验红、锁死即删旧文档 | [`pm-retro`](agile-team-sdd/skills/pm-retro-template/SKILL.md) |
 
 ## 快速开始
 
