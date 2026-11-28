@@ -142,7 +142,7 @@
     },
     {
       "name": "dev-code-review",
-      "description": "按项目规范做代码评审；通常由 dev-build LOOP 调用，也可单独评审他人 MR",
+      "description": "按项目规范做代码评审（含 why 注释与去冗余检查）；通常由 dev-build LOOP 调用，也可单独评审他人 MR",
       "when": "提交前自查、dev-build LOOP 中，或评审别人的 PR/MR 时",
       "produces": [
         "评审意见"
@@ -239,7 +239,7 @@
     },
     {
       "name": "pm-retro",
-      "description": "复盘并把改进项回写到 harness 本身",
+      "description": "复盘并把改进项回写到 harness（优先向架构/类型/Lint 下沉，锁死后精简文档）",
       "when": "迭代结束、或流程反复出问题需要修 harness 时",
       "produces": [
         "复盘记录",

@@ -52,7 +52,7 @@ agile-team-sdd/
 | | `dev-plan-amend` | 按人的修订意见改 plan |
 | | `dev-build` | 全栈 LOOP：实现 + 自测/UI 落盘修到绿 + 代码评审 |
 | | `dev-self-test` | 真实本地环境按 DST 自测并落盘（由 build LOOP 调用，可单跑） |
-| | `dev-code-review` | 代码评审（由 build LOOP 调用，可单跑） |
+| | `dev-code-review` | 代码评审，含 why 注释与去冗余检查（由 build LOOP 调用，可单跑） |
 | | `dev-ui-review` | 原型对照字段/控件与截图并落盘（由 build LOOP 调用） |
 | | `dev-release-plan` | 整理迭代上线准备清单 |
 | | `dev-create-mr` | 创建 Merge Request / Pull Request |
@@ -61,7 +61,7 @@ agile-team-sdd/
 | | `qa-write-manual-plan` | 编写手动测试与冒烟用例计划 |
 | **PM** | `pm-estimate` | 基于需求分类基线表估算工作量 |
 | | `pm-start-iteration` | 按版本名建立迭代目录 |
-| | `pm-retro` | 复盘并把改进项回写到 harness |
+| | `pm-retro` | 复盘并回写 harness（优先向架构/类型/Lint 下沉，锁死后精简文档） |
 | **Runner** | `overnight-runner` | 队列跑已确认 plan（多队列、看门狗、决策留痕；无角色前缀） |
 
 ## 为什么用占位符
